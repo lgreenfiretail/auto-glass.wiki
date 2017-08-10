@@ -1,4 +1,4 @@
-This is my first rails project. I wanted to try it out as part of a project that I'm working on for my [auto glass repair haverhill ma](http://www.haverhillwindshield.com/) website.  Hopefully I can create something unique and special for this. 
+This is my first rails project. I wanted to try it out as part of a project that I'm working on for my auto glass website.  Hopefully I can create something unique and special for this. 
 
 I'm new to this and not very experienced with rails, but I know a lot more about working with [windshield replacement haverhill](http://www.haverhillwindshield.com/) services clients. Writing about broken windshields is more in my wheelhouse.  I know a lot of the different companies in the northern Mass area that are auto glass repair shops and provide mobile services for replacing windshields. 
 
